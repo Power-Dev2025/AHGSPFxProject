@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "main-hub-client-side-solution",
+    "id": "43d9da2e-b169-4535-a30d-4fba998761d1",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.21.1"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "MainHUB description"
+      },
+      "longDescription": {
+        "default": "MainHUB description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "main-hub Feature",
+        "description": "The feature that activates elements of the main-hub solution.",
+        "id": "fc52f4c9-c3aa-49e4-a9fc-2334f6a97df9",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/main-hub.sppkg"
+  }
+}

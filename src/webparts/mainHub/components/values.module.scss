@@ -1,0 +1,44 @@
+@import "_global";
+
+.values__container {
+    width: 100%;
+    padding: 0 10px;
+    margin: 20px auto;
+    font-family: $primary-font;
+
+    h2 {
+        width: 95%;
+        color: $secondary-col;
+        font-size: 26px;
+        font-weight: 700;
+        margin-bottom: 15px;
+    }
+
+    .values__block {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+        align-items: center;
+        justify-content: space-between;
+
+        .values__items {
+            min-height: 80px;
+            background: $text-color-light;
+            border-radius: $border-radius;
+            box-shadow: $dropbox-shadow;
+            padding: 0 25px;
+            flex: 1 1 0;
+            display: flex;
+            gap: 10px;
+            align-items: center;
+            cursor: pointer;
+            position: relative;
+
+            label {
+                font-size: 20px;
+                font-weight: bold;
+                color: $secondary-col;
+            }
+        }
+    }
+}

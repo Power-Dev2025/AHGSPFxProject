@@ -1,0 +1,47 @@
+@import "_global";
+
+.aboutAHG__container{
+        // max-width: 1440px;
+        width: 98%;
+        margin: 20px auto 0;
+    h2{
+        width: 95%;
+        color: $secondary-col;
+        font-size: 26px;
+        font-weight: 700;
+        margin-bottom: 15px;
+    }
+    .aboutAHG__block{
+        @include ds-flex;
+        gap: 20px;
+        align-items: stretch;
+        justify-content: flex-start;
+        
+
+        .aboutAHG__items{
+            width: 50%;
+            flex: 1;
+            min-height: 135px;
+            background: $text-color-light;
+            border-radius: $border-radius;
+            box-shadow: $dropbox-shadow;
+            padding: 25px;
+            h3{
+                font-size: 20px;
+                margin-bottom: 10px;
+            }
+            p{
+                font-size: 18px;
+            }
+        }
+    }
+    @media (max-width: $breakpoint-tablet){
+        .aboutAHG__block{
+            flex-direction: column;
+
+            .aboutAHG__items{
+            width: 100%;
+            }
+        }
+    }
+}

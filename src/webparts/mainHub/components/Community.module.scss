@@ -1,0 +1,20 @@
+@import "_global";
+.communities__container {
+  // max-width: 1440px;
+  width: 98%;
+  margin: 20px auto;
+  background: #FFF;
+  border-radius: 10px;
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+}
+.communities__container h2 {
+  width: 95%;
+  color: #1B294B;
+  font-size: 26px;
+  font-weight: 700;
+  margin: 0 auto;
+  margin-bottom: 15px;
+}
+.communities__container img {
+  width: 100%;
+}

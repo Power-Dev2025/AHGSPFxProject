@@ -1,0 +1,18 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "18.20.8",
+    "sdksVersions": {},
+    "version": "1.21.1",
+    "libraryName": "main-hub",
+    "libraryId": "43d9da2e-b169-4535-a30d-4fba998761d1",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "MainHUB",
+    "solutionShortDescription": "MainHUB description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}
